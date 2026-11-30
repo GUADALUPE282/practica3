@@ -1,4 +1,3 @@
 # Mi primer lista de pendientes
 Aprender Git
 Crear mi cuenta de GitHub
-TEXTO EQUIVOCADO
