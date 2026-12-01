@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-# Lista de pendientes (version A)
-=======
-# Lista de pendientes (version B)
->>>>>>> version-b
+# Lista de pendientes del proyecto
